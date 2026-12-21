@@ -39,7 +39,7 @@ I'm a **builder** more than a theorist: I like shipping products end-to-end, fro
 
 ## Side Projects
 
-- **[♠️ SpinLab](https://github.com/Gaind3r/spinlab)** *(2026)*
+- **[♠️ SpinLab](https://github.com/tim-queriaux/spinlab)** *(2026)*
   Offline analysis and training platform for 3-player Spin & Go, built with Claude Code: hand-history parser, **Nash push/fold equilibria** computed in-house, opponent population stats with **Wilson intervals**, an EV-based decision engine and a spaced-repetition trainer (**Python, FastAPI, React, SQLite**, CI on GitHub Actions).
 
 - **[📱 TempoBot – iOS app in Swift](https://github.com/Rqbln/TempoBot)** *(2023)*
