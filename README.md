@@ -39,8 +39,8 @@ I'm a **builder** more than a theorist: I like shipping products end-to-end, fro
 
 ## Side Projects
 
-- **♠️ SpinLab (2026)**
-  Online poker training platform, built with Claude Code: it teaches the right decision in each spot, based on **odds** and the **opponent's playing style**.
+- **[♠️ SpinLab](https://github.com/Gaind3r/spinlab)** *(2026)*
+  Offline analysis and training platform for 3-player Spin & Go, built with Claude Code: hand-history parser, **Nash push/fold equilibria** computed in-house, opponent population stats with **Wilson intervals**, an EV-based decision engine and a spaced-repetition trainer (**Python, FastAPI, React, SQLite**, CI on GitHub Actions).
 
 - **[📱 TempoBot – iOS app in Swift](https://github.com/Rqbln/TempoBot)** *(2023)*
   Built version 1.2 of the **SwiftUI** app that drives smart plugs according to the **EDF Tempo** calendar: sign-up and login, network discovery, plug setup, schedules and manual override.
